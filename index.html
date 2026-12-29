@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First visit booking</title>
+<meta name="claude:search" content="Concept prototype of a telehealth first-visit booking flow. A patient answers five short steps (concern, state, time, payment, contact) while an appointment slip fills in beside the form. A second view shows the clinician's pre-visit brief drafted from those answers, with a source for every statement. Light and dark themes, sample data only.">
+<meta name="description" content="Concept prototype: a five-step telehealth booking flow and the clinician brief it feeds. Sample data, nothing is sent.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible+Next:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-act="skip">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top__in">
+    <p class="brand">
+      <svg class="brand__mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+        <path class="brand__card" d="M4 6h20a2 2 0 0 1 2 2v3.2a2.8 2.8 0 0 0 0 5.6V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3.2a2.8 2.8 0 0 0 0-5.6V8a2 2 0 0 1 2-2z"/>
+        <path class="brand__cut" d="M17.5 9.5v9" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1.6 3"/>
+      </svg>
+      <span>First visit</span>
+      <span class="chip">Concept prototype</span>
+    </p>
+    <nav class="views" aria-label="Prototype views">
+      <a href="#patient" data-view="patient">Patient booking</a>
+      <a href="#clinician" data-view="clinician">Clinician brief</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <div id="app"></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p>Concept prototype with a fictional clinic and sample data. Nothing you type leaves this page.</p>
+    <p>Karim Dovzhenko, product designer. Built with Claude Code. <a href="https://karimdovzhenko.framer.website">Portfolio</a></p>
+  </div>
+</footer>
+
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+<div id="toast" class="toast" aria-hidden="true" hidden></div>
+
+<script src="js/data.js" defer></script>
+<script src="js/core.js" defer></script>
+<script src="js/patient.js" defer></script>
+<script src="js/clinician.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
